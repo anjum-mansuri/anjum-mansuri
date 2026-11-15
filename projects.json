@@ -604,6 +604,16 @@
     "date": "2019-09-13"
   },
   {
+    "title": "Developer Portfolios",
+    "repo": "amin3ltd/developer-portfolios",
+    "url": "https://github.com/amin3ltd/developer-portfolios",
+    "student": "amin3ltd",
+    "course": "Machine Learning",
+    "tech": "Python · Jupyter",
+    "description": "Curated portfolio project",
+    "date": "2026-11-15"
+  },
+  {
     "title": "Diabetes Predictor",
     "repo": "pratiksavaliya2007-hue/diabetes-predictor",
     "url": "https://github.com/pratiksavaliya2007-hue/diabetes-predictor",
