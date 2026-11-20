@@ -73,9 +73,9 @@ Machine Learning · Linux & Operating Systems · UDP · SQL / PL-SQL / Oracle ·
 Student projects built under my guidance at LJ University. Each one credits me as Project Guide in its README. This list updates itself every day.
 
 <!-- GUIDED:START -->
-**100 student projects guided** · ML · Linux · UDP · auto-updated daily
+**101 student projects guided** · ML · Linux · UDP · auto-updated daily
 
-### 🤖 Machine Learning (39)
+### 🤖 Machine Learning (40)
 
 | Project | Student | Tech |
 |---|---|---|
@@ -87,6 +87,7 @@ Student projects built under my guidance at LJ University. Each one credits me a
 | [Credit Score](https://github.com/Bhavik0001/credit_score) | [@Bhavik0001](https://github.com/Bhavik0001) | Python · Jupyter |
 | [Developer Portfolios](https://github.com/emmabostian/developer-portfolios) | [@emmabostian](https://github.com/emmabostian) | Python · Jupyter |
 | [Developer Portfolios](https://github.com/amin3ltd/developer-portfolios) | [@amin3ltd](https://github.com/amin3ltd) | Python · Jupyter |
+| [Developer Portfolios](https://github.com/DevGodVGS/developer-portfolios) | [@DevGodVGS](https://github.com/DevGodVGS) | Python · Jupyter |
 | [Diabetes Predictor](https://github.com/pratiksavaliya2007-hue/diabetes-predictor) | [@pratiksavaliya2007-hue](https://github.com/pratiksavaliya2007-hue) | Python · Jupyter |
 | [Exam Glow-Up: Pass Predictor](https://gitlab.com/suzyvohra/exam-glow-up-pass-predictor) | [@suzyvohra](https://gitlab.com/suzyvohra) | Python · Jupyter |
 | [Fake News Buster](https://github.com/mittupatel269-netizen/Fake-News-Buster-) | [@mittupatel269-netizen](https://github.com/mittupatel269-netizen) | Python · Jupyter |
