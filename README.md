@@ -11,6 +11,7 @@
   <a href="https://orcid.org/0000-0002-6371-9480"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat&logo=orcid&logoColor=white" alt="ORCID"></a>
   <a href="https://www.researchgate.net/profile/Anjum-Mansuri"><img src="https://img.shields.io/badge/ResearchGate-00CCBB?style=flat&logo=researchgate&logoColor=white" alt="ResearchGate"></a>
   <a href="https://vidwan.inflibnet.ac.in/profile/748193"><img src="https://img.shields.io/badge/Vidwan-748193-0B4F6C?style=flat" alt="Vidwan"></a>
+  <a href="https://www.webofscience.com/wos/author/record/RNY-6766-2026"><img src="https://img.shields.io/badge/Web%20of%20Science-5E33BF?style=flat&logo=clarivate&logoColor=white" alt="Web of Science"></a>
   <img src="https://img.shields.io/badge/anjum.mansuri%40ljku.edu.in-D14836?style=flat&logo=gmail&logoColor=white" alt="Email">
 </p>
 
