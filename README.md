@@ -74,9 +74,9 @@ Machine Learning · Linux & Operating Systems · UDP · SQL / PL-SQL / Oracle ·
 Student projects built under my guidance at LJ University. Each one credits me as Project Guide in its README. This list updates itself every day.
 
 <!-- GUIDED:START -->
-**101 student projects guided** · ML · Linux · UDP · auto-updated daily
+**102 student projects guided** · ML · Linux · UDP · auto-updated daily
 
-### 🤖 Machine Learning (40)
+### 🤖 Machine Learning (41)
 
 | Project | Student | Tech |
 |---|---|---|
@@ -120,6 +120,7 @@ Student projects built under my guidance at LJ University. Each one credits me a
 | [Stroke Risk Radar](https://github.com/Princedarj/Stroke-Predction-ML) | [@Princedarj](https://github.com/Princedarj) | Python · Jupyter |
 | [Tumour Tagger](https://github.com/rushanshaikh0905-hub/Tumour_Tagger) | [@rushanshaikh0905-hub](https://github.com/rushanshaikh0905-hub) | Python · Jupyter |
 | [Video Game Hit Predictor](https://github.com/SamarSR7/B41_P10_video_gaem_hit_predicter) | [@SamarSR7](https://github.com/SamarSR7) | Python · Jupyter |
+| [Zomato Will This Place Hit 4 Stars](https://github.com/fenil0202-lgtm/P42-Zomato-Will-This-Place-Hit-4-Stars-) | [@fenil0202-lgtm](https://github.com/fenil0202-lgtm) | Python · Jupyter |
 
 ### 🐧 Linux Shell Scripting (52)
 
