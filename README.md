@@ -74,9 +74,9 @@ Machine Learning · Linux & Operating Systems · UDP · SQL / PL-SQL / Oracle ·
 Student projects built under my guidance at LJ University. Each one credits me as Project Guide in its README. This list updates itself every day.
 
 <!-- GUIDED:START -->
-**102 student projects guided** · ML · Linux · UDP · auto-updated daily
+**103 student projects guided** · ML · Linux · UDP · auto-updated daily
 
-### 🤖 Machine Learning (41)
+### 🤖 Machine Learning (42)
 
 | Project | Student | Tech |
 |---|---|---|
@@ -110,6 +110,7 @@ Student projects built under my guidance at LJ University. Each one credits me a
 | [Penguin Species ID](https://github.com/bilalh04-coder/penguin_species_id) | [@bilalh04-coder](https://github.com/bilalh04-coder) | Python · Jupyter |
 | [Phishing Link Detector](https://github.com/ravisuthar16/phishing-link-detector) | [@ravisuthar16](https://github.com/ravisuthar16) | Python · Jupyter |
 | [Play Store Predictor Guide](https://github.com/rudra8485/play-store-predictor-guide) | [@rudra8485](https://github.com/rudra8485) | Python · Jupyter |
+| [Port](https://github.com/karanbhange7-ai/port) | [@karanbhange7-ai](https://github.com/karanbhange7-ai) | Python · Jupyter |
 | [Rain Prediction](https://github.com/Aryan-Patel-6997/ML-RAIN_P56) | [@Aryan-Patel-6997](https://github.com/Aryan-Patel-6997) | Python · Jupyter |
 | [Screen Time Personality](https://github.com/harshbrahmbhatt2347-source/screen-time-personality) | [@harshbrahmbhatt2347-source](https://github.com/harshbrahmbhatt2347-source) | Python · Jupyter |
 | [Should I Buy a Car?](https://github.com/dinkalshah619/Should_I_Buy_A_Car) | [@dinkalshah619](https://github.com/dinkalshah619) | Python · Jupyter |
