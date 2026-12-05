@@ -74,7 +74,7 @@ Machine Learning · Linux & Operating Systems · UDP · SQL / PL-SQL / Oracle ·
 Student projects built under my guidance at LJ University. Each one credits me as Project Guide in its README. This list updates itself every day.
 
 <!-- GUIDED:START -->
-**103 student projects guided** · ML · Linux · UDP · auto-updated daily
+**104 student projects guided** · ML · Linux · UDP · auto-updated daily
 
 ### 🤖 Machine Learning (42)
 
@@ -123,7 +123,7 @@ Student projects built under my guidance at LJ University. Each one credits me a
 | [Video Game Hit Predictor](https://github.com/SamarSR7/B41_P10_video_gaem_hit_predicter) | [@SamarSR7](https://github.com/SamarSR7) | Python · Jupyter |
 | [Zomato Will This Place Hit 4 Stars](https://github.com/fenil0202-lgtm/P42-Zomato-Will-This-Place-Hit-4-Stars-) | [@fenil0202-lgtm](https://github.com/fenil0202-lgtm) | Python · Jupyter |
 
-### 🐧 Linux Shell Scripting (52)
+### 🐧 Linux Shell Scripting (53)
 
 | Project | Student | Tech |
 |---|---|---|
@@ -140,6 +140,7 @@ Student projects built under my guidance at LJ University. Each one credits me a
 | [Content Calendar](https://github.com/ronak960/Content_calander) | [@ronak960](https://github.com/ronak960) | Bash |
 | [Deadline Radar](https://github.com/ambaliyalarohan-ctrl/Deadline-Radar) | [@ambaliyalarohan-ctrl](https://github.com/ambaliyalarohan-ctrl) | Bash |
 | [Developer Portfolios](https://github.com/Arpan-Dey-Web/Developer-Portfolios) | [@Arpan-Dey-Web](https://github.com/Arpan-Dey-Web) | Bash |
+| [Developer Portfolios](https://github.com/arpandey47/Developer-Portfolios) | [@arpandey47](https://github.com/arpandey47) | Bash |
 | [Duplicate File Finder](https://github.com/Shah-Priyansh-29/dupfinder) | [@Shah-Priyansh-29](https://github.com/Shah-Priyansh-29) | Bash |
 | [EMI Calculator](https://github.com/NevilPatel-22/L88-EMI-Calculator) | [@NevilPatel-22](https://github.com/NevilPatel-22) | Bash |
 | [Event RSVP Manager](https://github.com/hamzavora17/event-rsvp-manager) | [@hamzavora17](https://github.com/hamzavora17) | Bash |
