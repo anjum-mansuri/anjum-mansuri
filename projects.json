@@ -780,6 +780,16 @@
     "date": "2026-11-01"
   },
   {
+    "title": "Lol Ranked Match Predictor",
+    "repo": "gauseekhizar1208-source/lol-ranked-match-predictor",
+    "url": "https://github.com/gauseekhizar1208-source/lol-ranked-match-predictor",
+    "student": "gauseekhizar1208-source",
+    "course": "Machine Learning",
+    "tech": "Python · Jupyter",
+    "description": "Predict the winner of a League of Legends ranked game from 10-minute stats (Random Forest) - ML-I Lab P06",
+    "date": "2026-12-17"
+  },
+  {
     "title": "ML Lab Project",
     "repo": "krishr0007/ML",
     "url": "https://github.com/krishr0007/ML",

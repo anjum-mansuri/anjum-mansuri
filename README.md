@@ -74,9 +74,9 @@ Machine Learning · Linux & Operating Systems · UDP · SQL / PL-SQL / Oracle ·
 Student projects built under my guidance at LJ University. Each one credits me as Project Guide in its README. This list updates itself every day.
 
 <!-- GUIDED:START -->
-**104 student projects guided** · ML · Linux · UDP · auto-updated daily
+**105 student projects guided** · ML · Linux · UDP · auto-updated daily
 
-### 🤖 Machine Learning (42)
+### 🤖 Machine Learning (43)
 
 | Project | Student | Tech |
 |---|---|---|
@@ -103,6 +103,7 @@ Student projects built under my guidance at LJ University. Each one credits me a
 | [Loan Approval Predictor](https://gitlab.com/Aasma_Chopda2411/ml_loan_approved_project) | [@Aasma_Chopda2411](https://gitlab.com/Aasma_Chopda2411) | Python · Jupyter |
 | [Loan Approval Predictor (P36)](https://github.com/SamarSR7/P36_B42_LOAN-) | [@SamarSR7](https://github.com/SamarSR7) | Python · Jupyter |
 | [Loan Approved Or Not](https://github.com/SamarSR7/loan-approved-or-not) | [@SamarSR7](https://github.com/SamarSR7) | Python · Jupyter |
+| [Lol Ranked Match Predictor](https://github.com/gauseekhizar1208-source/lol-ranked-match-predictor) | [@gauseekhizar1208-source](https://github.com/gauseekhizar1208-source) | Python · Jupyter |
 | [ML Lab Project](https://github.com/krishr0007/ML) | [@krishr0007](https://github.com/krishr0007) | Python · Jupyter |
 | [ML Model Project](https://github.com/jaydeep1572/Ml---Model-2) | [@jaydeep1572](https://github.com/jaydeep1572) | Python · Jupyter |
 | [ML Project](https://github.com/junedhalai02/ML_Project) | [@junedhalai02](https://github.com/junedhalai02) | Python · Jupyter |
