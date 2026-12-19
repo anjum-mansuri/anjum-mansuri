@@ -74,7 +74,7 @@ Machine Learning · Linux & Operating Systems · UDP · SQL / PL-SQL / Oracle ·
 Student projects built under my guidance at LJ University. Each one credits me as Project Guide in its README. This list updates itself every day.
 
 <!-- GUIDED:START -->
-**105 student projects guided** · ML · Linux · UDP · auto-updated daily
+**106 student projects guided** · ML · Linux · UDP · auto-updated daily
 
 ### 🤖 Machine Learning (43)
 
@@ -182,7 +182,7 @@ Student projects built under my guidance at LJ University. Each one credits me a
 | [WeatherScope](https://github.com/fatemakhojani103-blip/WeatherScope) | [@fatemakhojani103-blip](https://github.com/fatemakhojani103-blip) | Bash |
 | [Workout Planner](https://github.com/MannGohil18/L85-Workout-Planner) | [@MannGohil18](https://github.com/MannGohil18) | Bash |
 
-### 🌐 UDP (9)
+### 🌐 UDP (10)
 
 | Project | Student | Tech |
 |---|---|---|
@@ -194,6 +194,7 @@ Student projects built under my guidance at LJ University. Each one credits me a
 | [LifeCare: Hospital Management](https://github.com/manngohil018-create/lifecare) | [@manngohil018-create](https://github.com/manngohil018-create) | Laravel · PHP |
 | [Medicine Reminder App](https://github.com/Nahiyan00035/medicine-reminder-app) | [@Nahiyan00035](https://github.com/Nahiyan00035) | Flutter |
 | [MediKit](https://github.com/maitri566/medikit_udp) | [@maitri566](https://github.com/maitri566) | App |
+| [Tofu YouTube Clone Main](https://github.com/stdved8181patel-source/Tofu-YouTube-Clone-main) | [@stdved8181patel-source](https://github.com/stdved8181patel-source) | TypeScript |
 | [Tofu: YouTube-style Video Platform](https://github.com/TarunGadhvi/Tofu-YouTube-Clone) | [@TarunGadhvi](https://github.com/TarunGadhvi) | Next.js · TypeScript |
 <!-- GUIDED:END -->
 

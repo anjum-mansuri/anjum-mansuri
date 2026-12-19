@@ -1073,6 +1073,16 @@
     "date": "2026-11-02"
   },
   {
+    "title": "Tofu YouTube Clone Main",
+    "repo": "stdved8181patel-source/Tofu-YouTube-Clone-main",
+    "url": "https://github.com/stdved8181patel-source/Tofu-YouTube-Clone-main",
+    "student": "stdved8181patel-source",
+    "course": "UDP",
+    "tech": "TypeScript",
+    "description": "Tofu is a YouTube clone built with Next.js and React, featuring video streaming, uploading, playlists, user authentication, and AI-powered features.",
+    "date": "2026-12-19"
+  },
+  {
     "title": "Tofu: YouTube-style Video Platform",
     "repo": "TarunGadhvi/Tofu-YouTube-Clone",
     "url": "https://github.com/TarunGadhvi/Tofu-YouTube-Clone",
